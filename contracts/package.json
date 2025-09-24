@@ -1,0 +1,22 @@
+{
+  "name": "bookstore-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:book": "hardhat run scripts/00_deploy_bookcoin.js --network polygonAmoy",
+    "deploy:store": "hardhat run scripts/01_deploy_bookstore.js --network polygonAmoy",
+    "seed:skus": "hardhat run scripts/02_seed_skus.js --network polygonAmoy",
+    "deploy:staking": "hardhat run scripts/03_deploy_staking.js --network polygonAmoy",
+    "snapshot:set": "hardhat run scripts/04_snapshot_now.js --network polygonAmoy"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
